@@ -2,3 +2,7 @@
 ![tanya ai](image-1.png)
 ![about](image-2.png)
 ![menu](image-3.png)
+![coursel](image-4.png)
+![card](image-5.png)
+![form dan footer](image-6.png)
+![accourdians](image-7.png)
