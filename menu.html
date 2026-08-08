@@ -1,695 +1,364 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Menu | Kedai Bu Yanti</title>
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
-        <div class="container">
-
-            <a class="navbar-brand fw-bold" href="index.html">
-                <i class="bi bi-cup-hot-fill me-2"></i>
-                Kedai Bu Yanti
-            </a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarMenu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarMenu">
-
-                <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="menu.html">Menu</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#tanyaAI">Tanya AI</a>
-                    </li>
-
-                </ul>
-
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+            <div class="container py-2">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <span class="brand-mark"><i class="bi bi-cup-hot"></i></span>
+                    <span>Kedai Bu Yanti</span>
+                </a>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Buka navigasi">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="menu.html">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Tentang</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tanya-ai.html">Tanya AI</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <a class="btn btn-coffee rounded-pill px-4" href="tanya-ai.html">Tanya Sekarang <i class="bi bi-arrow-up-right ms-1"></i></a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-
-        </div>
-    </nav>
-
-    <header class="hero">
-        <div class="container text-center">
-
-            <span class="badge bg-warning text-dark mb-3">
-                Menu Favorit Kedai Bu Yanti
-            </span>
-
-            <h1 class="display-4 fw-bold">
-                Nikmati Kopi dan Snack Terbaik
-            </h1>
-
-            <p class="lead mt-3">
-                Berbagai pilihan kopi, minuman segar, dan snack rumahan
-                yang dibuat menggunakan bahan berkualitas.
-            </p>
-
-        </div>
+        </nav>
     </header>
 
-    <section class="py-5">
-        <div class="container">
-
-            <div class="text-center mb-5">
-                <h2 class="fw-bold">Coffee Menu</h2>
-                <p class="text-muted">
-                    Pilihan kopi favorit pelanggan.
-                </p>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-8">
+                        <span class="eyebrow"><span></span>Menu Kedai</span>
+                        <h1>Temukan teman terbaik untuk <em>waktumu.</em></h1>
+                        <p>Mulai dari kopi klasik sampai snack rumahan, pilih sesuai selera dan suasana hatimu hari ini.</p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="border-start ps-4 ps-lg-5">
+                            <span class="section-label">Pilihan Kedai</span>
+                            <h3 class="mt-3 mb-2">Untuk setiap suasana.</h3>
+                            <p class="mb-0">Kopi, minuman segar, dan camilan untuk menemani harimu.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="row g-4">
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600"
-                            class="card-img-top"
-                            alt="Kopi Susu">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-success mb-2">
-                                Best Seller
-                            </span>
-
-                            <h5 class="card-title">
-                                Kopi Susu
-                            </h5>
-
-                            <p class="card-text">
-                                Perpaduan espresso dan susu segar.
-                            </p>
-
-                            <h6 class="text-warning fw-bold">
-                                Rp18.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
-                        </div>
-
+        <section class="section-space menu-section">
+            <div class="container">
+                <div class="menu-toolbar d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                    <div>
+                        <span class="section-label">Pilihan Kami</span>
+                        <h2 class="mb-0">Menu favorit</h2>
                     </div>
-
+                    <div class="d-flex flex-wrap gap-2">
+                        <button type="button" class="btn btn-coffee btn-sm rounded-pill px-3 menu-filter active" data-filter="semua">Semua</button>
+                        <button type="button" class="btn btn-outline-coffee btn-sm rounded-pill px-3 menu-filter" data-filter="kopi">Kopi</button>
+                        <button type="button" class="btn btn-outline-coffee btn-sm rounded-pill px-3 menu-filter" data-filter="snack">Snack</button>
+                        <button type="button" class="btn btn-outline-coffee btn-sm rounded-pill px-3 menu-filter" data-filter="non-kopi">Non-Kopi</button>
+                    </div>
                 </div>
 
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
-                            class="card-img-top"
-                            alt="Americano">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-primary mb-2">
-                                Favorite
-                            </span>
-
-                            <h5 class="card-title">
-                                Americano
-                            </h5>
-
-                            <p class="card-text">
-                                Espresso dengan air panas yang nikmat.
-                            </p>
-
-                            <h6 class="text-warning fw-bold">
-                                Rp15.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
-                        </div>
-
+                <div class="row g-4 mt-3" id="menuGrid">
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="kopi">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800" alt="Kopi Susu">
+                                <span class="product-tag">Terlaris</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Kopi</span>
+                                        <h3>Kopi Susu</h3>
+                                    </div>
+                                    <strong>Rp18K</strong>
+                                </div>
+                                <p>Espresso dan susu segar dengan rasa manis yang lembut.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Kopi Susu" data-price="Rp18.000" data-description="Perpaduan espresso dan susu segar dengan rasa yang lembut dan seimbang.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
                     </div>
 
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600"
-                            class="card-img-top"
-                            alt="Latte">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-warning text-dark mb-2">
-                                Recommended
-                            </span>
-
-                            <h5 class="card-title">
-                                Latte
-                            </h5>
-
-                            <p class="card-text">
-                                Espresso dengan susu creamy yang lembut.
-                            </p>
-
-                            <h6 class="text-warning fw-bold">
-                                Rp22.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
-                        </div>
-
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="kopi">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800" alt="Americano">
+                                <span class="product-tag">Favorit</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Kopi</span>
+                                        <h3>Americano</h3>
+                                    </div>
+                                    <strong>Rp15K</strong>
+                                </div>
+                                <p>Espresso dengan air panas untuk rasa kopi yang lebih bold.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Americano" data-price="Rp15.000" data-description="Espresso dengan air panas yang menghasilkan rasa kopi lebih bold dan aroma yang khas.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
                     </div>
 
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
-                            class="card-img-top"
-                            alt="Cappuccino">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-danger mb-2">
-                                New
-                            </span>
-
-                            <h5 class="card-title">
-                                Cappuccino
-                            </h5>
-
-                            <p class="card-text">
-                                Espresso, susu, dan foam yang lembut.
-                            </p>
-
-                            <h6 class="text-warning fw-bold">
-                                Rp20.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
-                        </div>
-
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="kopi">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800" alt="Latte">
+                                <span class="product-tag">Pilihan</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Kopi</span>
+                                        <h3>Latte</h3>
+                                    </div>
+                                    <strong>Rp22K</strong>
+                                </div>
+                                <p>Espresso dengan susu creamy yang lembut dan ringan.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Latte" data-price="Rp22.000" data-description="Espresso dengan susu creamy yang lembut untuk kamu yang menyukai rasa kopi yang ringan.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
                     </div>
 
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="kopi">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800" alt="Cappuccino">
+                                <span class="product-tag">Baru</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Kopi</span>
+                                        <h3>Cappuccino</h3>
+                                    </div>
+                                    <strong>Rp20K</strong>
+                                </div>
+                                <p>Espresso, susu, dan foam lembut dalam satu cangkir.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Cappuccino" data-price="Rp20.000" data-description="Perpaduan espresso, susu, dan foam lembut dengan tekstur yang nyaman dinikmati.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="snack">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?w=800" alt="Kentang Goreng">
+                                <span class="product-tag">Favorit</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Snack</span>
+                                        <h3>Kentang Goreng</h3>
+                                    </div>
+                                    <strong>Rp15K</strong>
+                                </div>
+                                <p>Kentang goreng renyah dengan saus pilihan untuk teman ngopi.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Kentang Goreng" data-price="Rp15.000" data-description="Kentang goreng renyah yang cocok dinikmati sendiri atau sebagai teman secangkir kopi.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="snack">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=800" alt="Roti Bakar">
+                                <span class="product-tag">Pilihan</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Snack</span>
+                                        <h3>Roti Bakar</h3>
+                                    </div>
+                                    <strong>Rp14K</strong>
+                                </div>
+                                <p>Roti hangat dengan pilihan topping manis yang sederhana.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Roti Bakar" data-price="Rp14.000" data-description="Roti bakar hangat dengan pilihan topping yang cocok dipadukan dengan kopi favoritmu.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="snack">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800" alt="Pisang Goreng">
+                                <span class="product-tag">Rumahan</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Snack</span>
+                                        <h3>Pisang Goreng</h3>
+                                    </div>
+                                    <strong>Rp13K</strong>
+                                </div>
+                                <p>Pisang goreng hangat dengan tekstur renyah di luar.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Pisang Goreng" data-price="Rp13.000" data-description="Pisang goreng hangat dengan tekstur renyah yang cocok untuk menemani waktu santai.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="non-kopi">
+                        <article class="menu-card h-100">
+                            <div class="menu-card-image">
+                                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800" alt="Teh Lemon">
+                                <span class="product-tag">Segar</span>
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="d-flex justify-content-between align-items-start gap-3">
+                                    <div>
+                                        <span class="menu-category">Non-Kopi</span>
+                                        <h3>Teh Lemon</h3>
+                                    </div>
+                                    <strong>Rp12K</strong>
+                                </div>
+                                <p>Minuman segar dengan perpaduan teh dan lemon yang ringan.</p>
+                                <button type="button" class="btn btn-outline-coffee rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#menuDetailModal" data-menu="Teh Lemon" data-price="Rp12.000" data-description="Teh segar dengan sentuhan lemon yang ringan dan cocok diminum kapan saja.">Lihat Detail <i class="bi bi-arrow-up-right ms-1"></i></button>
+                            </div>
+                        </article>
+                    </div>
                 </div>
 
+                <div id="emptyMenu" class="empty-menu text-center d-none">
+                    <div class="value-icon mx-auto mb-3"><i class="bi bi-search"></i></div>
+                    <h3>Menu belum ditemukan</h3>
+                    <p>Coba pilih kategori menu lainnya.</p>
+                </div>
             </div>
+        </section>
 
-        </div>
-    </section>
-
-    <section class="py-5 bg-light">
-        <div class="container">
-
-            <div class="text-center mb-5">
-                <h2 class="fw-bold">Snack Menu</h2>
-                <p class="text-muted">
-                    Teman terbaik menikmati secangkir kopi.
-                </p>
+        <section class="menu-promo-section">
+            <div class="container">
+                <div class="promo-card">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-8">
+                            <span class="section-label light-label">Teman Ngopi</span>
+                            <h2>Pesan kopi, pilih snack, lalu nikmati waktumu.</h2>
+                            <p>Kalau masih bingung memilih, kamu bisa meminta rekomendasi melalui Tanya AI.</p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end">
+                            <a href="tanya-ai.html" class="btn btn-light rounded-pill px-4 py-3">Cari Rekomendasi <i class="bi bi-arrow-up-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="row g-4">
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?w=600"
-                            class="card-img-top"
-                            alt="French Fries">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-success mb-2">
-                                Best Seller
-                            </span>
-
-                            <h5 class="card-title">
-                                French Fries
-                            </h5>
-
-                            <p class="card-text">
-                                Kentang goreng renyah disajikan dengan saus pilihan.
-                            </p>
-
-                            <h6 class="fw-bold text-warning">
-                                Rp15.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
-                        </div>
-
-                    </div>
-
+        <section class="section-space facilities-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="section-label">Lebih dari Sekadar Menu</span>
+                    <h2>Hal kecil yang membuat <em>betah.</em></h2>
                 </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
-                            class="card-img-top"
-                            alt="Toast">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-primary mb-2">
-                                Favorite
-                            </span>
-
-                            <h5 class="card-title">
-                                Roti Bakar
-                            </h5>
-
-                            <p class="card-text">
-                                Roti bakar dengan berbagai pilihan topping.
-                            </p>
-
-                            <h6 class="fw-bold text-warning">
-                                Rp14.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
+                <div class="row g-4 mt-2">
+                    <div class="col-6 col-lg-3">
+                        <div class="facility-card h-100">
+                            <i class="bi bi-wifi"></i>
+                            <h3>WiFi</h3>
+                            <p>Internet untuk menemani belajar dan bekerja.</p>
                         </div>
-
                     </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600"
-                            class="card-img-top"
-                            alt="Banana">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-warning text-dark mb-2">
-                                Recommended
-                            </span>
-
-                            <h5 class="card-title">
-                                Pisang Goreng
-                            </h5>
-
-                            <p class="card-text">
-                                Pisang goreng hangat dengan taburan keju.
-                            </p>
-
-                            <h6 class="fw-bold text-warning">
-                                Rp13.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
+                    <div class="col-6 col-lg-3">
+                        <div class="facility-card h-100">
+                            <i class="bi bi-lightning-charge"></i>
+                            <h3>Colokan</h3>
+                            <p>Tempat mengisi daya saat kamu sedang produktif.</p>
                         </div>
-
                     </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600"
-                            class="card-img-top"
-                            alt="Donut">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-danger mb-2">
-                                New
-                            </span>
-
-                            <h5 class="card-title">
-                                Donat Cokelat
-                            </h5>
-
-                            <p class="card-text">
-                                Donat empuk dengan topping cokelat premium.
-                            </p>
-
-                            <h6 class="fw-bold text-warning">
-                                Rp12.000
-                            </h6>
-
-                            <button class="btn btn-outline-dark w-100">
-                                Detail Menu
-                            </button>
-
+                    <div class="col-6 col-lg-3">
+                        <div class="facility-card h-100">
+                            <i class="bi bi-car-front"></i>
+                            <h3>Parkir</h3>
+                            <p>Area parkir yang mudah digunakan pelanggan.</p>
                         </div>
-
                     </div>
-
+                    <div class="col-6 col-lg-3">
+                        <div class="facility-card h-100">
+                            <i class="bi bi-people"></i>
+                            <h3>Nyaman</h3>
+                            <p>Ruang santai untuk ngobrol bersama teman.</p>
+                        </div>
+                    </div>
                 </div>
-
             </div>
+        </section>
+    </main>
 
-        </div>
-    </section>
-
-    <section class="py-5">
-        <div class="container">
-
-            <div class="card bg-dark text-white shadow-lg">
-
-                <div class="card-body text-center py-5">
-
-                    <span class="badge bg-warning text-dark mb-3">
-                        Promo Spesial
-                    </span>
-
-                    <h2 class="fw-bold">
-                        Beli 2 Kopi Gratis 1 Snack
-                    </h2>
-
-                    <p class="lead">
-                        Berlaku setiap hari Senin sampai Jumat selama
-                        persediaan masih ada.
-                    </p>
-
-                    <a href="#" class="btn btn-warning btn-lg">
-                        Pesan Sekarang
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <section class="py-5 bg-light">
-        <div class="container">
-
-            <div class="text-center mb-5">
-
-                <h2 class="fw-bold">
-                    Fasilitas Kedai
-                </h2>
-
-                <p class="text-muted">
-                    Nikmati kenyamanan selama berada di Kedai Bu Yanti.
-                </p>
-
-            </div>
-
-            <div class="row g-4 text-center">
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-wifi display-4 text-warning mb-3"></i>
-
-                            <h5>Free WiFi</h5>
-
-                            <p class="mb-0">
-                                Internet gratis untuk seluruh pelanggan.
-                            </p>
-
-                        </div>
-
+    <div class="modal fade" id="menuDetailModal" tabindex="-1" aria-labelledby="menuDetailTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content menu-modal">
+                <div class="modal-header border-0">
+                    <div>
+                        <span class="section-label">Detail Menu</span>
+                        <h2 class="modal-title mt-2" id="menuDetailTitle">Nama Menu</h2>
                     </div>
-
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Tutup"></button>
                 </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-car-front-fill display-4 text-warning mb-3"></i>
-
-                            <h5>Parking Area</h5>
-
-                            <p class="mb-0">
-                                Area parkir luas dan aman.
-                            </p>
-
-                        </div>
-
-                    </div>
-
+                <div class="modal-body pt-0">
+                    <p id="menuDetailDescription">Deskripsi menu.</p>
+                    <div class="modal-price" id="menuDetailPrice">Rp0</div>
                 </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-plug-fill display-4 text-warning mb-3"></i>
-
-                            <h5>Charging Spot</h5>
-
-                            <p class="mb-0">
-                                Stop kontak tersedia di setiap meja.
-                            </p>
-
-                        </div>
-
-                    </div>
-
+                <div class="modal-footer border-0">
+                    <a href="tanya-ai.html" class="btn btn-coffee rounded-pill px-4">Tanya Rekomendasi <i class="bi bi-arrow-up-right ms-1"></i></a>
+                    <button type="button" class="btn btn-outline-secondary rounded-pill px-4" data-bs-dismiss="modal">Tutup</button>
                 </div>
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card shadow-sm h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-house-heart-fill display-4 text-warning mb-3"></i>
-
-                            <h5>Cozy Place</h5>
-
-                            <p class="mb-0">
-                                Tempat nyaman untuk belajar dan bekerja.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <div class="modal fade" id="menuModal" tabindex="-1">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-
-                <div class="modal-header">
-
-                    <h5 class="modal-title">
-                        Tentang Menu Kedai Bu Yanti
-                    </h5>
-
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-
-                </div>
-
-                <div class="modal-body">
-
-                    <p>
-                        Seluruh menu di Kedai Bu Yanti dibuat menggunakan bahan-bahan
-                        berkualitas dan diproses secara higienis untuk menjaga rasa
-                        serta kepuasan pelanggan.
-                    </p>
-
-                    <p>
-                        Kami menyediakan berbagai pilihan kopi, minuman segar,
-                        dan snack rumahan yang cocok dinikmati bersama keluarga,
-                        teman, maupun rekan kerja.
-                    </p>
-
-                </div>
-
-                <div class="modal-footer">
-
-                    <button class="btn btn-secondary" data-bs-dismiss="modal">
-                        Tutup
-                    </button>
-
-                </div>
-
             </div>
         </div>
     </div>
 
-    <section class="py-5">
+    <footer class="footer-section">
         <div class="container">
-
-            <div class="row align-items-center g-4">
-
-                <div class="col-lg-6">
-
-                    <h2 class="fw-bold mb-4">
-                        Informasi Kedai
-                    </h2>
-
-                    <p>
-                        <i class="bi bi-geo-alt-fill text-warning me-2"></i>
-                        Jl. Malioboro No. 10, Yogyakarta
-                    </p>
-
-                    <p>
-                        <i class="bi bi-clock-fill text-warning me-2"></i>
-                        Buka Setiap Hari (08.00 - 20.00 WIB)
-                    </p>
-
-                    <p>
-                        <i class="bi bi-telephone-fill text-warning me-2"></i>
-                        0812-3456-7890
-                    </p>
-
-                    <p>
-                        <i class="bi bi-envelope-fill text-warning me-2"></i>
-                        kedaibuyanti@email.com
-                    </p>
-
+            <div class="row g-4 justify-content-between">
+                <div class="col-lg-5">
+                    <a href="index.html" class="footer-brand"><span class="brand-mark"><i class="bi bi-cup-hot"></i></span> Kedai Bu Yanti</a>
+                    <p class="footer-description">Kopi, snack rumahan, dan tempat nyaman untuk menemani cerita sehari-hari.</p>
                 </div>
-
-                <div class="col-lg-6">
-
-                    <div class="card shadow-sm">
-
-                        <div class="card-body">
-
-                            <h4 class="fw-bold mb-3">
-                                Jam Operasional
-                            </h4>
-
-                            <table class="table table-borderless mb-0">
-
-                                <tr>
-                                    <td>Senin - Jumat</td>
-                                    <td>08.00 - 20.00</td>
-                                </tr>
-
-                                <tr>
-                                    <td>Sabtu</td>
-                                    <td>08.00 - 21.00</td>
-                                </tr>
-
-                                <tr>
-                                    <td>Minggu</td>
-                                    <td>09.00 - 20.00</td>
-                                </tr>
-
-                            </table>
-
-                        </div>
-
-                    </div>
-
+                <div class="col-6 col-lg-2">
+                    <h5>Navigasi</h5>
+                    <a href="index.html">Beranda</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="about.html">Tentang</a>
+                    <a href="tanya-ai.html">Tanya AI</a>
                 </div>
-
+                <div class="col-6 col-lg-3">
+                    <h5>Jam Buka</h5>
+                    <p>Senin - Jumat<br>08.00 - 20.00 WIB</p>
+                    <p>Sabtu - Minggu<br>08.00 - 21.00 WIB</p>
+                </div>
             </div>
-
-        </div>
-    </section>
-
-    <footer class="py-4 bg-dark text-white">
-
-        <div class="container text-center">
-
-            <h5 class="fw-bold mb-3">
-                <i class="bi bi-cup-hot-fill me-2"></i>
-                Kedai Bu Yanti
-            </h5>
-
-            <p class="mb-3">
-                Nikmati kopi terbaik dan snack rumahan dengan pelayanan yang
-                ramah dan suasana yang nyaman.
-            </p>
-
-            <div class="mb-3">
-
-                <a href="#" class="text-white me-3">
-                    <i class="bi bi-facebook fs-4"></i>
-                </a>
-
-                <a href="#" class="text-white me-3">
-                    <i class="bi bi-instagram fs-4"></i>
-                </a>
-
-                <a href="#" class="text-white me-3">
-                    <i class="bi bi-whatsapp fs-4"></i>
-                </a>
-
-                <a href="#" class="text-white">
-                    <i class="bi bi-twitter-x fs-4"></i>
-                </a>
-
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                <span>&copy; 2026 Kedai Bu Yanti. Semua hak dilindungi.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
             </div>
-
-            <small>
-                &copy; 2026 Kedai Bu Yanti. All Rights Reserved.
-            </small>
-
         </div>
-
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
-
 </body>
-
 </html>

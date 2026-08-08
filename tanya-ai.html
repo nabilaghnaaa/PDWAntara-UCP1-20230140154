@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanya AI | Kedai Bu Yanti</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+            <div class="container py-2">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <span class="brand-mark"><i class="bi bi-cup-hot"></i></span>
+                    <span>Kedai Bu Yanti</span>
+                </a>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Buka navigasi">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Tentang</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="tanya-ai.html">Tanya AI</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <a class="btn btn-coffee rounded-pill px-4" href="tanya-ai.html">Tanya Sekarang <i class="bi bi-arrow-up-right ms-1"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero ai-page-hero">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <span class="eyebrow"><span></span>Asisten Kedai</span>
+                        <h1>Masih bingung memilih? <em>Tanya saja.</em></h1>
+                        <p>Kamu bisa bertanya tentang menu, harga, rekomendasi minuman, atau snack yang cocok untuk menemani aktivitasmu.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="ai-intro-card">
+                            <div class="ai-intro-icon"><i class="bi bi-chat-square-text"></i></div>
+                            <div>
+                                <span>Asisten Kedai Bu Yanti</span>
+                                <strong>Siap membantu memilih menu</strong>
+                            </div>
+                            <div class="ai-status"><span></span> Online</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-space chat-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-9 col-lg-10">
+                        <div class="chat-layout">
+                            <div class="chat-header">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="chat-avatar"><i class="bi bi-cup-hot"></i></div>
+                                    <div>
+                                        <strong>Kedai AI</strong>
+                                        <span><i class="bi bi-circle-fill"></i> Siap membantu</span>
+                                    </div>
+                                </div>
+                                <span class="chat-time">Asisten menu</span>
+                            </div>
+                            <div class="chat-box" id="chatBox" aria-live="polite">
+                                <div class="chat-message ai-message">
+                                    <div class="message-avatar"><i class="bi bi-cup-hot"></i></div>
+                                    <div class="message-content">
+                                        <span class="message-name">Kedai AI</span>
+                                        <div class="message-bubble">
+                                            <p>Halo! Mau cari minuman atau snack untuk menemani harimu?</p>
+                                        </div>
+                                        <span class="message-time">Sekarang</span>
+                                    </div>
+                                </div>
+                                <div class="chat-message user-message">
+                                    <div class="message-content">
+                                        <span class="message-name">Kamu</span>
+                                        <div class="message-bubble">
+                                            <p>Aku mau minuman yang tidak terlalu manis.</p>
+                                        </div>
+                                        <span class="message-time">Sekarang</span>
+                                    </div>
+                                </div>
+                                <div class="chat-message ai-message">
+                                    <div class="message-avatar"><i class="bi bi-cup-hot"></i></div>
+                                    <div class="message-content">
+                                        <span class="message-name">Kedai AI</span>
+                                        <div class="message-bubble">
+                                            <p>Kamu bisa coba Americano. Rasanya lebih bold dan tidak menggunakan tambahan susu manis.</p>
+                                        </div>
+                                        <span class="message-time">Sekarang</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="typing-indicator d-none" id="typingIndicator">
+                                <div class="message-avatar"><i class="bi bi-cup-hot"></i></div>
+                                <div class="typing-content">
+                                    <span>Kedai AI sedang mengetik</span>
+                                    <div class="typing-dots">
+                                        <i></i>
+                                        <i></i>
+                                        <i></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <form id="aiChatForm" class="chat-form">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="userQuestion" placeholder="Contoh: Kopi apa yang tidak terlalu manis?" autocomplete="off">
+                                    <button type="submit" class="btn btn-coffee" id="sendQuestion" aria-label="Kirim pertanyaan">
+                                        <i class="bi bi-arrow-up"></i>
+                                    </button>
+                                </div>
+                                <div class="chat-form-bottom d-flex justify-content-between align-items-center gap-3 mt-2">
+                                    <span><i class="bi bi-info-circle me-1"></i> Jawaban AI bersifat rekomendasi.</span>
+                                    <span id="questionError" class="question-error d-none">Tulis pertanyaan terlebih dahulu.</span>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="suggestion-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-label">Contoh Pertanyaan</span>
+                    <h2>Belum tahu mau <em>bertanya apa?</em></h2>
+                </div>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-3">
+                        <button type="button" class="suggestion-card w-100 text-start" data-question="Kopi apa yang tidak terlalu manis?">
+                            <i class="bi bi-cup-hot"></i>
+                            <strong>Kopi tidak terlalu manis</strong>
+                            <span>Rekomendasi kopi</span>
+                        </button>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <button type="button" class="suggestion-card w-100 text-start" data-question="Snack apa yang cocok untuk teman ngopi?">
+                            <i class="bi bi-basket2"></i>
+                            <strong>Snack teman ngopi</strong>
+                            <span>Rekomendasi makanan</span>
+                        </button>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <button type="button" class="suggestion-card w-100 text-start" data-question="Minuman apa yang cocok untuk sore hari?">
+                            <i class="bi bi-sun"></i>
+                            <strong>Minuman sore</strong>
+                            <span>Rekomendasi waktu</span>
+                        </button>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <button type="button" class="suggestion-card w-100 text-start" data-question="Menu apa yang paling populer di Kedai Bu Yanti?">
+                            <i class="bi bi-star"></i>
+                            <strong>Menu paling populer</strong>
+                            <span>Menu favorit</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-space faq-section">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-4">
+                        <span class="section-label">Pertanyaan Umum</span>
+                        <h2>Yang sering ditanyakan <em>pelanggan.</em></h2>
+                        <p>Kalau pertanyaanmu belum terjawab, langsung tanyakan melalui ruang percakapan di atas.</p>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="accordion faq-accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                                        Apa saja menu yang tersedia?
+                                    </button>
+                                </h2>
+                                <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Kedai Bu Yanti menyediakan berbagai pilihan kopi, minuman non-kopi, dan snack rumahan seperti Kopi Susu, Americano, Latte, Cappuccino, Roti Bakar, Pisang Goreng, dan lainnya.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                                        Berapa kisaran harga menunya?
+                                    </button>
+                                </h2>
+                                <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Harga menu tersedia mulai dari sekitar Rp12.000. Kamu dapat melihat daftar lengkap dan harga setiap menu melalui halaman Menu.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                                        Apakah tersedia tempat untuk belajar atau bekerja?
+                                    </button>
+                                </h2>
+                                <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Tersedia WiFi dan colokan yang dapat digunakan pelanggan untuk belajar atau bekerja sambil menikmati menu dari kedai.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">
+                                        Apakah rekomendasi AI menggunakan data internet?
+                                    </button>
+                                </h2>
+                                <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Tidak. Fitur Tanya AI pada website ini merupakan simulasi untuk kebutuhan prototipe. Jawaban dibuat menggunakan logika JavaScript sederhana dan tidak terhubung ke API, database, atau layanan AI eksternal.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-space pt-0">
+            <div class="container">
+                <div class="ai-bottom-cta">
+                    <div>
+                        <span class="section-label light-label">Sudah Tahu Mau Apa?</span>
+                        <h2>Yuk, lihat menu lengkap kami.</h2>
+                    </div>
+                    <a href="menu.html" class="btn btn-light rounded-pill px-4 py-3">Lihat Menu <i class="bi bi-arrow-up-right ms-2"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4 justify-content-between">
+                <div class="col-lg-5">
+                    <a href="index.html" class="footer-brand"><span class="brand-mark"><i class="bi bi-cup-hot"></i></span> Kedai Bu Yanti</a>
+                    <p class="footer-description">Kopi, snack rumahan, dan tempat nyaman untuk menemani cerita sehari-hari.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5>Navigasi</h5>
+                    <a href="index.html">Beranda</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="about.html">Tentang</a>
+                    <a href="tanya-ai.html">Tanya AI</a>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h5>Jam Buka</h5>
+                    <p>Senin - Jumat<br>08.00 - 20.00 WIB</p>
+                    <p>Sabtu - Minggu<br>08.00 - 21.00 WIB</p>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                <span>&copy; 2026 Kedai Bu Yanti. Semua hak dilindungi.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
